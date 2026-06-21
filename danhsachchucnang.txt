@@ -1,0 +1,53 @@
+DANH SÁCH CHỨC NĂNG - WEB ĐẶC SẢN NINH THUẬN
+
+1. GUEST (KHÁCH VÃNG LAI)
+- Xem danh sách đặc sản
+- Xem chi tiết sản phẩm
+- Tìm kiếm đặc sản theo tên
+- Lọc theo địa danh
+- Sắp xếp theo giá / lượt xem / mới nhất
+- Xem danh sách địa danh Ninh Thuận
+- Xem chi tiết địa danh và các đặc sản liên quan
+- Xem danh sách cửa hàng
+- Xem chi tiết cửa hàng (địa chỉ, SĐT, toạ độ, link Google Maps)
+
+2. USER (NGƯỜI DÙNG)
+- Đăng ký tài khoản
+- Đăng nhập / Đăng xuất
+- Cập nhật thông tin cá nhân (tên, SĐT, mật khẩu)
+- Check-in tại cửa hàng bằng GPS (bán kính 200m)
+- Check-in giả lập (chế độ demo)
+- Xem lịch sử check-in
+- Bình luận sản phẩm (chỉ khi đã check-in tại cửa hàng bán sản phẩm đó)
+- Đánh giá sao 1-5
+- Lưu sản phẩm yêu thích
+- Bỏ lưu sản phẩm yêu thích
+- Xem danh sách yêu thích
+
+3. OWNER (CHỦ CỬA HÀNG)
+- Đăng sản phẩm mới (chờ admin duyệt)
+- Xem danh sách sản phẩm của mình
+- Xoá sản phẩm của mình
+- Thêm cửa hàng mới (nhập toạ độ hoặc lấy vị trí hiện tại)
+- Xem danh sách cửa hàng của mình
+- Quản lý sản phẩm bán tại cửa hàng
+
+4. ADMIN (QUẢN TRỊ VIÊN)
+- Xem thống kê tổng quan (8 chỉ số: tổng user, owner, sản phẩm duyệt/chờ, cửa hàng, check-in, bình luận, tổng sản phẩm)
+- Xem top sản phẩm xem nhiều nhất
+- Quản lý người dùng (đổi vai trò, khoá / mở khoá, xoá)
+- Duyệt sản phẩm chờ duyệt
+- Từ chối sản phẩm
+- Xuất CSDL ra file SQL (tải xuống)
+- Nhập CSDL từ file SQL (upload)
+
+5. CHỨC NĂNG HỆ THỐNG
+- Đăng nhập JWT
+- Phân quyền 3 vai trò: user / owner / admin
+- API REST chuẩn
+- Kiểm tra khoảng cách check-in bằng công thức Haversine
+- Xác thực bình luận qua check-in (chống fake review)
+- Responsive trên mobile / tablet / desktop
+- Header có dropdown menu cho user
+- Test E2E tự động bằng Playwright (15 test case)
+- Export / Import database SQL (CLI và Web UI)

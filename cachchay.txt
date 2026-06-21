@@ -1,0 +1,53 @@
+CÁCH CHẠY DỰ ÁN ĐẶC SẢN NINH THUẬN
+
+YÊU CẦU
+- Node.js 18 trở lên
+- MySQL 8 (user: root, pass: root)
+
+BƯỚC 1: TẠO DATABASE
+Mở MySQL Workbench hoặc phpMyAdmin, import file:
+    database/ninhthuan_dacsan.sql
+Hoặc dùng dòng lệnh:
+    mysql -uroot -proot < database/ninhthuan_dacsan.sql
+
+BƯỚC 2: CHẠY BACKEND
+    cd server
+    npm install
+    node index.js
+Server chạy tại http://localhost:4000
+
+BƯỚC 3: CHẠY FRONTEND (chế độ dev)
+Mở terminal khác:
+    cd client
+    npm install
+    npm run dev
+Frontend chạy tại http://localhost:5173
+
+HOẶC CHẠY PRODUCTION (chỉ 1 cổng)
+    cd client
+    npm install
+    npm run build
+    cd ../server
+    node index.js
+Truy cập http://localhost:4000 (server tự serve cả frontend)
+
+TÀI KHOẢN MẪU
+    Admin: admin@nt.vn / admin123
+    Owner: owner@nt.vn / owner123
+    User:  user@nt.vn  / user123
+
+CHẠY TEST PLAYWRIGHT
+    cd tests
+    npm install
+    npx playwright install chromium
+    npx playwright test
+
+XUẤT / NHẬP CSDL
+    cd server
+    npm run export    (xuất ra database/<tên>_<ngày>.sql)
+    npm run import    (nhập file .sql mới nhất trong database/)
+
+LƯU Ý
+- Nếu đổi user/pass MySQL: sửa file server/.env
+- Cổng mặc định 4000 (backend), 5173 (frontend dev)
+- Reset dữ liệu mẫu: cd server && node seed.js
